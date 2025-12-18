@@ -1,1 +1,1 @@
-This is just a sample to try out github
+This is just a sample project to try out github
